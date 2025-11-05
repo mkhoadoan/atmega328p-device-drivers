@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../atmega328p-drivers"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"\"*.c\"": "\"c\"",
+			"*.c": "c",
+			"gpio.C": "cpp",
+			"hal_gpio.h": "c",
+			"io.h": "c",
+			"iom328p.h": "c",
+			"twi.h": "c",
+			"delay.h": "c"
+		}
+	}
+}
